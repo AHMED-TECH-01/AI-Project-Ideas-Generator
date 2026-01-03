@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Project Ideas Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-container">
+        <div class="orb orb-purple-top"></div>
+        <div class="orb orb-pink-right"></div>
+        <div class="orb orb-blue-left"></div>
+        <div class="orb orb-pink-bottom-right"></div>
+        <div class="orb orb-red-bottom"></div>
+        <div class="orb orb-blue-bottom-left"></div>
+        <div class="grid-pattern"></div>
+        <div class="tech-elements" id="techElements"></div>
+        <div class="border-glow"></div>
+    </div>
+
+    <div class="content">
+        <div class="container">
+            <div class="left-section">
+                <h2>
+                    <div class="brain-icon">🧠</div>
+                    AI Fusion
+                </h2>
+                <h1>AI Project<br>Ideas<br>Generator</h1>
+                <p>Discover innovative software project ideas instantly.<br>Get guidance and build smarter.</p>
+                <div class="button-group">
+                    <button class="btn btn-primary" onclick="generateIdea()">
+                        Generate Idea
+                    </button>
+                    <button class="btn btn-secondary">
+                        💾 Explore Projects
+                    </button>
+                </div>
+            </div>
+
+            <div class="right-section">
+                <div class="card">
+                    <div class="card-title">
+                        <div class="card-icon"></div>
+                        AI Idea Input
+                    </div>
+                    <div class="form-group">
+                        <label>Skill Level</label>
+                        <select id="skillLevel">
+                            <option>Beginner</option>
+                            <option>Intermediate</option>
+                            <option>Advanced</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Tech Focus</label>
+                        <select id="techFocus">
+                            <option>Web, JavaScript</option>
+                            <option>Mobile, React Native</option>
+                            <option>Python, Data Science</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Interests</label>
+                        <input type="text" id="interests" placeholder="E.g. Health, Finance">
+                    </div>
+                    <button class="generate-btn" onclick="generateIdea()">Generate</button>
+                </div>
+
+                <div class="card output-card hidden" id="outputCard">
+                    <div class="card-title">
+                        <div class="card-icon"></div>
+                        Generated Idea Output
+                    </div>
+                    <div class="idea-title" id="ideaTitle"></div>
+                    <div class="idea-desc" id="ideaDesc"></div>
+                    <div class="tags" id="ideaTags"></div>
+                    <div class="idea-buttons">
+                        <button class="idea-btn">Save Idea</button>
+                        <button class="idea-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="class.js"></script>
+</body>
+
+</html>
